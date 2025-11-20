@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EcoRefil — Refil sustentável e acessível</title>
+  <style>
+    :root{--green:#2e8b57;--dark:#113;--muted:#6b6b6b}
+    body{font-family:Inter,system-ui,Segoe UI,Arial;margin:0;color:#111;background:#f7fbf7}
+    header{background:linear-gradient(90deg,var(--green),#67c08a);color:white;padding:48px 20px;text-align:center}
+    .container{max-width:980px;margin:24px auto;padding:0 16px}
+    .hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+    .hero .copy{flex:1 1 320px}
+    h1{font-size:28px;margin:0 0 12px}
+    p.lead{margin:0 0 18px;color:#f0fff3}
+    .cta{background:#fff;color:var(--green);padding:12px 18px;border-radius:8px;font-weight:700;text-decoration:none}
+    .visual{flex:1 1 280px;text-align:center}
+    .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+    .card{background:white;padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(16,24,16,0.06);text-align:center}
+    .card h3{margin:8px 0 6px;font-size:16px}
+    .infographic{display:flex;gap:14px;flex-wrap:wrap;margin:20px 0}
+    .info-box{flex:1 1 220px;background:linear-gradient(180deg,#fff,#f5fff7);padding:14px;border-radius:10px;border:1px solid rgba(46,139,87,0.08)}
+    footer{padding:20px;text-align:center;color:var(--muted);font-size:14px}
+    .features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+    .badge{display:inline-block;background:rgba(255,255,255,0.18);padding:6px 10px;border-radius:20px;margin-right:8px}
+    .cta-row{margin-top:18px;display:flex;gap:12px;justify-content:center}
+    @media(max-width:800px){.card-grid{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr}}
+    @media(max-width:480px){header{padding:28px 12px}h1{font-size:22px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <div class="copy">
+        <h1>EcoRefil — Recarregue. Economize. Proteja o planeta.</h1>
+        <p class="lead">Refis ultraconcentrados e estações de recarga simples para famílias: menos plástico, menos gasto, mais futuro.</p>
+        <div class="cta-row">
+          <a class="cta" href="#onde">Encontre um ponto</a>
+          <a class="cta" style="background:rgba(255,255,255,0.2);color:#fff" href="#como">Como funciona</a>
+        </div>
+        <div style="margin-top:14px;color:rgba(255,255,255,0.95)">
+          <span class="badge">Acessível</span>
+          <span class="badge">Sem App obrigatório</span>
+          <span class="badge">Impacto real</span>
+        </div>
+      </div>
+      <div class="visual">
+        <img src="/mnt/data/A_flat-style_digital_illustration_depicts_an_EcoRe.png" alt="EcoRefil" style="max-width:320px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.12)">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="principais" style="margin-top:8px">
+      <h2 id="principais">Como o EcoRefil ajuda você</h2>
+      <div class="card-grid">
+        <div class="card"><strong>Economia</strong><h3>Pagamento por volume</h3><p style="color:var(--muted)">Compre apenas o que precisa — até 30% mais barato que marcas convencionais.</p></div>
+        <div class="card"><strong>Sustentável</strong><h3>Menos plástico</h3><p style="color:var(--muted)">Cada recarga evita uma embalagem descartável no meio ambiente.</p></div>
+        <div class="card"><strong>Prático</strong><h3>Pontos no seu bairro</h3><p style="color:var(--muted)">Recarregue em mercearias, farmácias e estações comunitárias próximas.</p></div>
+      </div>
+    </section>
+
+    <section id="como" style="margin-top:26px">
+      <h2>Como funciona — em 4 passos</h2>
+      <div class="infographic">
+        <div class="info-box">
+          <strong>1</strong>
+          <p><em>Leve seu frasco reutilizável</em></p>
+          <p style="color:var(--muted)">Ou compre um dispenser acessível no ponto.</p>
+        </div>
+        <div class="info-box">
+          <strong>2</strong>
+          <p><em>Escolha produto e volume</em></p>
+          <p style="color:var(--muted)">250ml / 500ml / 1L — pague só pelo que levar.</p>
+        </div>
+        <div class="info-box">
+          <strong>3</strong>
+          <p><em>Dispense e pague</em></p>
+          <p style="color:var(--muted)">PIX, dinheiro ou créditos locais — opção sem app.</p>
+        </div>
+        <div class="info-box">
+          <strong>4</strong>
+          <p><em>Leve e compartilhe</em></p>
+          <p style="color:var(--muted)">Ganhe pontos e descontos ao retornar embalagens.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <h2>Principais recursos</h2>
+      <div class="features">
+        <div class="info-box"><strong>Estações modulares</strong><p style="color:var(--muted)">Fáceis de instalar em lojas e condomínios.</p></div>
+        <div class="info-box"><strong>Refis ultraconcentrados</strong><p style="color:var(--muted)">Menor custo e menor impacto logístico.</p></div>
+        <div class="info-box"><strong>Preço social</strong><p style="color:var(--muted)">Estrutura de preço pensada para baixa renda.</p></div>
+        <div class="info-box"><strong>Programa comunitário</strong><p style="color:var(--muted)">Parcerias com ONGs e cooperativas locais.</p></div>
+      </div>
+    </section>
+
+    <section style="margin-top:20px">
+      <h2 id="onde">Encontre um ponto perto de você</h2>
+      <p style="color:var(--muted)">Mapa interativo em breve — por enquanto, insira seu CEP para ver pontos parceiros.</p>
+      <form onsubmit="event.preventDefault();alert('Buscando pontos (demo)');" style="display:flex;gap:8px;max-width:420px;margin-top:10px">
+        <input placeholder="Digite seu CEP" style="flex:1;padding:10px;border-radius:8px;border:1px solid #ddd">
+        <button class="cta" type="submit">Buscar</button>
+      </form>
+    </section>
+
+    <section style="margin-top:26px;text-align:center">
+      <h2>Impacto real</h2>
+      <p style="color:var(--muted)">Cada 1.000 recargas evita cerca de 800 embalagens plásticas. Junte-se a nós!</p>
+      <div style="display:flex;gap:12px;justify-content:center;margin-top:12px;flex-wrap:wrap">
+        <div style="background:#fff;padding:12px;border-radius:8px;min-width:160px;box-shadow:0 6px 18px rgba(16,24,16,0.06)"><strong>Kg plástico evitado</strong><div style="font-size:22px;color:var(--green);margin-top:6px">800</div></div>
+        <div style="background:#fff;padding:12px;border-radius:8px;min-width:160px;box-shadow:0 6px 18px rgba(16,24,16,0.06)"><strong>Economia média/família</strong><div style="font-size:22px;color:var(--green);margin-top:6px">~R$120/ano</div></div>
+      </div>
+    </section>
+
+    <section style="margin-top:26px;background:linear-gradient(90deg,#fff,#f4fff7);padding:18px;border-radius:12px">
+      <h2>Fale conosco</h2>
+      <p style="color:var(--muted)">Quer instalar um ponto parceiro ou saber mais? Envie mensagem pelo WhatsApp ou preencha o formulário.</p>
+      <form onsubmit="event.preventDefault();alert('Obrigado! Entraremos em contato (demo)');" style="display:flex;gap:8px;flex-wrap:wrap">
+        <input placeholder="Nome" style="padding:10px;border-radius:8px;border:1px solid #ddd;flex:1">
+        <input placeholder="WhatsApp" style="padding:10px;border-radius:8px;border:1px solid #ddd;flex:1">
+        <input placeholder="CEP (opcional)" style="padding:10px;border-radius:8px;border:1px solid #ddd;width:160px">
+        <button class="cta" style="margin-left:auto">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    © EcoRefil — Refil sustentável • Projeto-conceito • Imagem: /mnt/data/A_flat-style_digital_illustration_depicts_an_EcoRe.png
+  </footer>
+</body>
+</html>
